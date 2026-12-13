@@ -1,0 +1,500 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    height: 16vh;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+}
+nav a{
+    color:white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+nav a:hover {
+    color:#333;
+}
+.logo{
+   width: 150px;
+   height: 200px;
+   display: flex;
+}
+.logoimg{
+    position: absolute;
+    left: 70px;
+    width: 250px;
+    height: 55px;
+}
+.brand{
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+    gap: 3em;
+    left: 60%;
+}
+.brand a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+p{
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  font-family:'Poppins';
+  font-weight: bold;
+  line-height: 1.5;
+}
+body {
+    margin: 0;
+    width: 100vw;
+    background-color:white;
+}
+.dropdown{
+    position: relative;
+}
+.dropdown-menu{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    width: 280px;
+    list-style: none;
+    padding: 10px 0;
+    display: none;
+    transition: 0.5s ease;
+    box-shadow: 0 4px 12px #fff(0,0,0,0.15);
+    z-index: 1000%;
+}
+.dropdown-menu li a{
+    display: block;
+    padding: 12px 18px;
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+.dropdown-menu li a:hover{
+    background-color: #f2f2f2;
+    color: black;
+}
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+.hero-homepg img {
+    width: 100%;
+    margin-top: 5%;
+    height: 70%;
+    background-image: url("Images/Hp\ 1.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-bottom: 3px solid black;
+}
+.hero {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    overflow: hidden;
+}
+.hero-text {
+    position: absolute;
+    top: 30%;
+    left: 13%;
+    transform: translateX(-20%);
+    color: white;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.hero-text h1 {
+    font-size: 80px;
+    font-weight: bolder;
+}
+.hero-text p {
+    font-size: 25px;
+    color: white;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    font-family: Bebas Neue,'Courier New', Courier, monospace;
+}
+.hero-btn {
+    display: block;
+    margin-top: 60px;
+    align-self: flex-start;
+    position: absolute;
+    top: 60%;
+    left: 10%;
+    transform: translateX(-20%);
+    color: black;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.hero-btn a{
+    color: black;
+    display: inline-block;
+    padding: 28px 80px;
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 35px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    background: wheat;
+    border-radius: 8px;
+}
+
+.hero-btn a:hover {
+    background-color: #333;
+    color: white;
+}
+.intro h2 {
+  color: black;
+  text-align: center;
+  font-size: 80px;
+}
+
+.slogan {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.slogan span {
+    display: inline-block;
+    width: 30px;
+    height: 3px;
+    background-color: white;
+}
+
+p {
+    color: black;
+    text-align: center;
+    font-size: 30px;
+    margin: 15px auto;
+    line-height: 1.5;
+}
+h3 {
+    color: black;
+    text-align: center;
+    font-size: 40px;
+    margin-top: 30px;
+}
+
+/* Products section */
+.products-section {
+    background: #111;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.products-section h2 {
+    color: #fff;
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+/* Product grid */
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Product card */
+.product-card {
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: #c5a253;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Product image */
+.product-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    background: #f5f5f5;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.04);
+}
+
+/* Product name */
+.product-card h3 {
+    color: white;
+    font-size: 17px;
+    margin: 18px 0 10px;
+    letter-spacing: 1px;
+}
+
+/* Price */
+.product-card p {
+    color: #d6b45c;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Button */
+.product-card button {
+    background: #c5a253;
+    color: #111;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.product-card button:hover {
+    background: white;
+    transform: scale(1.04);
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product-card img {
+        height: 160px;
+    }
+}
+
+@media (max-width: 400px) {
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.brand-history {
+    display: flex-start;
+    color: black;
+    text-align: center;
+    top: 10%;
+}
+.brand-history h3 {
+    font-size: 40px;
+    color: #f5b400;
+}
+.brand-history p {
+    font-size: 20px;
+    color: black;
+}
+.footer {
+    width: 100%;
+    color: white;
+    padding: 40px 5%;
+    position: absolute;
+    top: 270%;
+}
+
+.footer-links {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.innercnt{
+    width: 90vw;
+    height: 20vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.innerinner {
+    position: absolute;
+    top: 190%;
+    left: 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;    
+    padding: 12px 35px;
+}
+
+.innerinner h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: black;
+    line-height: 50px;
+}
+
+.innerinner p {
+    font-size:  30px;
+    color: black;
+    font-weight: bold;
+    font-family: Bebas Neue,'Courier New', Courier, monospace;
+}
+.footer-links {
+    position: absolute;
+    top: 190%;
+    left: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    padding: 12px 50px;
+}
+ 
+.footer-links h1 {
+    font-size: 50px;
+    color: black;
+    font-weight: bold;
+    line-height: 50px;
+}
+
+.footer-links a {
+    font-size: 25px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    text-decoration: none;
+    color:black;
+}    
+.footer-links a:hover {
+    color: #fff;
+}
+.footer-media {
+    position: absolute;
+    top: 195%;
+    left: 72%;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+}
+.footer-media h1 {
+    color: black;
+    font-size: 50px; 
+    font-weight: bold;
+}
+.footer-media img{
+    width: 7%;
+    margin-top: 11%;
+    height: 70%;
+    
+}
+.footer-media a {
+    font-size: 20px;
+    margin-top: -8%;
+    margin-left: 14%;
+    text-align: left;
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+}
+.footer-media a:hover {
+    color: #333;
+}
+.footer-social{
+    position: absolute;
+    top: 200%;
+    left: 72%;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+}
+.footer-social img{
+    width: 7%;
+    margin-top: 10%;
+    height: 70%;
+}
+.footer-social a{
+    font-size: 20px;
+    margin-top: -7.5%;
+    margin-left: 14%;
+    text-align: left;
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+}
+.footer-world{
+    position: absolute;
+    top: 200%;
+    left: 72%;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+}
+.footer-world img{
+    width: 9%;
+    margin-top: 34%;
+    height: 70%;
+}
+.footer-world a{
+    font-size: 20px;
+    margin-top: -8%;
+    margin-left: 14%;
+    text-align: left;
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+}
+.footer-bottom {
+    position: absolute;
+    top: 280%;
+    left: -1%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;   
+    border-top: 3px solid black;
+    width: 102%;
+}
+
+.footer-bottom p {
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+    font-family: Bebas Neue,'Courier New', Courier, monospace ;
+}
+
